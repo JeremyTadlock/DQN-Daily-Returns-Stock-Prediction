@@ -595,3 +595,5 @@ date,student,prediction_pct,actual_pct,timestamp_utc
 2026-12-21,"Student B — Finer Resolution (±2.5%, 0.1%)",-0.5999999999999999,0.5622796213788028,2026-12-18 16:09:57 UTC
 2026-12-22,"Student A — Normal Resolution (±4%, 0.5%)",0.0,,2026-12-21 19:46:16 UTC
 2026-12-22,"Student B — Finer Resolution (±2.5%, 0.1%)",0.40000000000000036,,2026-12-21 19:46:16 UTC
+2026-12-23,"Student A — Normal Resolution (±4%, 0.5%)",0.0,,2026-12-22 17:30:03 UTC
+2026-12-23,"Student B — Finer Resolution (±2.5%, 0.1%)",0.40000000000000036,,2026-12-22 17:30:03 UTC
